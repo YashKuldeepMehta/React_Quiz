@@ -1,10 +1,11 @@
 
-const ScoreCard = ({score,total})=>{
+const ScoreCard = ({score})=>{
 
     return (
         <>
         <h2>Quiz Completed!!</h2>
         <h3>Your score : <b>{score} / {total}</b>
+        
         </>
     )
 }
